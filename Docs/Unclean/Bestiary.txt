@@ -1,0 +1,216 @@
+
+2D Beta Era Zombies
+Tier I - Gray Zombies (Infected)
+Normal, gray or pale zombies are the first enemies you will meet when entering the city. They appear practically everywhere in the western half of the city and are perfect training targets for weaker survivors. The first 10 blocks around the outpost are almost only populated by these zombies, aside from the occasional Green Zombie. These are the zombies from which you loot Infected blood samples for Research missions.
+
+Kid Zombie
+Kid Zombie
+15 Health Points, 9 Damage per Hit, 10 Experience
+In-Game Name: Infected Child Zombie
+Many children were infected during the first zombie outbreaks. Many more were easily killed by survivors soon after, and still more child zombies emerge from dreary buildings every day, walking reminders of what many of the citizens of Fairview had lost during the outbreak. Their pre-pubescent bodies being fragile, they are easily dispatched.
+
+
+
+
+Female Zombie (2D)
+Female Zombie (2D)
+22 Health Points, 12 Damage per Hit, 14 Experience
+In-Game Name: Infected Female Zombie
+Mothers, daughters, sisters, aunts, wives, and friends who lost their lives in the early stages of the zombie outbreak. They retain no memories of their former lives and attack any and all humans, even ones with whom they shared the deepest connections with. Survivors who recognize their loved ones have had trouble killing them, and those that have say it's one of the darkest moments they have ever experienced.
+
+
+
+
+Female Naked Zombie
+Female Naked Zombie
+22 Health Points, 12 Damage per Hit, 14 Experience
+In-Game Name: Infected Female Zombie
+Some humans were seemingly caught naked while being transformed from infection into the monsters they now are. Many speculate that these undead females were once called girls and prostitutes who were still on duty when the epidemic struck. Like Sodom and Gomorrah before it, Fairview is burning for all its sins. Sick parodies of the human ideals of beauty, these undead women walk about the familiar streets they once patrolled so very long ago.
+
+
+
+
+Male Zombie (2D)
+Male Zombie (2D)
+26 Health Points, 15 Damage per Hit, 14 Experience
+In-Game Name: Infected Male Zombie
+Much tougher than the female and kid zombies, because they are less affected by knockback and deal more damage. Their additional muscle mass enables them to take a lot of punishment, so beware of male zombies if you are not certain you will win in a fight with one.
+
+
+
+
+Male Naked Zombie
+Male Naked Zombie
+26 Health Points, 15 Damage per Hit, 14 Experience
+In-Game Name: Infected Male Zombie
+Some humans were seemingly caught naked while being transformed from infection into the monsters they now are. These unfortunate men were caught taking a shower, sleeping naked, or buying a prostitute's services when the epidemic struck. They now prowl the streets with the clothed zombies.
+
+
+
+
+Female Fat Zombie
+Female Fat Zombie
+30 Health Points, 15 Damage per Hit, 19 Experience
+In-Game Name: Infected Female Zombie
+Slightly weaker than a male fat zombie, identifiable by the blue shower cap it wears. Fat zombies are very resistant to knockback and weak hits such as a non-critical chainsaw or knife hit won't interrupt its attacks nor be able to stop them once they're coming for you. They were hungry during life, and now they're even more hungry after getting infected.
+
+
+
+
+Male Fat Zombie
+Male Fat Zombie
+34 Health Points, 18 Damage per Hit, 19 Experience
+In-Game Name: Infected Male Zombie
+These are the strongest of all normal zombies that can be found near the outpost. Like the Female Fat Zombies, they are not knocked back or interrupted by weak weapons and should be fought with caution. Their body seems to be mainly a bunch of fat, but there's a good bit of muscle within that as well - that mixture makes them both powerful and quite resistant to most weaker attacks.
+
+
+
+
+Tier II - Purple Zombies (Burnt/Charred Zombies) & Crows
+Purple-grayish zombies and crows will initially appear about 10 blocks away from the outpost in any direction. Even though purple is a very unusual skin color, they are almost always called like that since their skin does in fact have a very subtle magenta tone. During the "Burning Days", a lot of zombies were simply wounded, bound together and burned on large piles which can still be found in the city.
+
+Yet a good lot of zombies survived this, only their clothes, human skin and the ropes turned to ashes, while the highly regenerative N4 virus generated a new skin right above the zombies' muscles. At first this skin was blue, then soon it turned purple and stayed that way. Due to these mutations and their history, these zombies are also referred to as "Charred Zombies". These are the zombies from which you loot Charred/Crow blood Samples for Research missions.
+
+Crow
+Crow
+5 Health Points, 38 Damage per Hit, 18 Experience
+In-Game Name: Crow
+Whether they are birds that have been feeding on infected flesh and are infected by an avian strain of the N4 virus, or are just driven by extreme hunger, the crows of Fairview are known to attack survivors. While they are weak, they can fly over any terrain and do massive damage, as they hit exposed areas on a survivor's head and neck. While they often hunt alone, they are known to come in flocks when aggro is high.
+
+Crows cannot appear in buildings.
+
+
+
+Female Purple Zombie
+Female Purple Zombie
+65 ~ 72 Health Points, 33 Damage per Hit, 58 Experience
+In-Game Name: Female Charred Zombie
+The weaker one of the two purple zombies, recognizable mostly by its size. Female purple zombies deal significantly more damage than normal zombies but have slightly shorter reach. Purple zombies are believed to be burned, as they are often found in large bonfire piles.
+
+
+
+
+Male Purple Zombie
+Male Purple Zombie
+~ 79 Health Points, 36 Damage per Hit, 58 Experience
+In-Game Name: Male Charred Zombie
+The male counterpart to the purple family is more heavily built than its female counterpart. Purple male zombies are less affected by knockback than normal male zombies, and deal a lot more damage.
+
+
+
+
+
+Tier III - Red Zombies (Mutated Zombies)
+Red zombies, fat red zombies, and long armed red zombies, all horribly mutated into monsters and with differing features, whether it be a huge gain in muscle or an extension in skeletal structure, are found in stages, meaning they aren't truly one group. They appear about 20 or 30 blocks away from the outpost and are the strongest of all regular zombies. These are the zombies from which you loot Mutant/Adv. Mutant blood Samples for Research missions.
+
+Red Zombie
+Red Zombie
+109 ~ 128 Health Points, 51 Damage per Hit, 96 Experience
+In-Game Name: Mutant Zombie
+A red zombie, with more muscle and a grotesque, almost alien appearance, is a dangerous foe by any standards. When he gains speed he is a force to be reckoned with. Compared to normal and purple zombies, red zombies do a lot of damage when they hit you. This kind of zombie was first seen about 20 blocks away from the outpost. Furthermore, some people have been fooled by these zombies into thinking they are Long-Armed Red Zombies - both are much larger than their unmutated comrades and nearly have the same appearance, their only difference is that Long-Armed have their arms jutting out much further, obviously.
+
+
+
+
+Fat Red Zombie
+Fat Red Zombie
+~ 135 Health Points, 60 Damage per Hit, 120 Experience
+In-Game Name: Mutant Zombie
+The fatter version of the Red Zombie. Don't be fooled - they are harder to kill and knock back due to their many layers of protective fat and corrupted flesh. The "downside" of their additional strength and resistance against hits is that they move slightly slower than regular red zombies. At about 30 blocks away from the outpost, fat red zombies were spotted.
+
+
+
+
+Long-Armed Red Zombie
+Long-Armed Red Zombie
+~ 180 Health Points, 75 Damage per Hit, 156 Experience
+In-Game Name: Advanced Mutant Zombie
+These zombies are far stronger than both red zombies and their fatter counterpart and have replaced the shiny red zombies. Their long arms extend their reach of melee attacks quite a bit, so being a skilled runner will help. They are thought to have grown long arms as the result of eating the bones, and therefore the calcium, of their prey. It is more likely, however, results of mutations from exposure to N4. Long armed zombies are only found in the farthest Northern and Southern reaches of the city. It is said that those survivors who use weaker weapons have suicidal tendencies.
+
+
+
+
+
+Tier IV - Green Zombies (Irradiated Zombies)
+A few zombies are heavily irradiated versions of their brethren, thus meaning they must have been exposed to radiation of some sort, causing them to glow green. They stick out and can be seen easily, even against the dark horizon. They are the first Infected to appear in the screen. They randomly appear in their weaker brethren's zone or even farther out in the Inner City. All of them possess extraordinary health, strength and speed once angered or sufficiently damaged. All green zombies carry some kind of valuable item, the quality of which depends on the type of monster and area where it was found. Looting this reward, however, is difficult due to the many weaker zombies that always follow these beasts to share in the almost always guaranteed meal after a battle. Green zombies prefer to ambush their prey when they are hiding in buildings to entrap and swarm them with their "minion" zombies, which appear to follow them around, or attract them. Whatever theories say about them, they're still threats. After December 27th 2008, the appearance rate of Green Zombies was increased to counter complaints that looting wasn't fair, and that one should have to earn rarer items by fighting for them.
+
+(Note: With the release of missions, some insight was given on green zombies. Green zombies are referred to as "irradiated" - players may be tasked with looting "Irradiated" Blood Samples from green zombies.)
+
+Green Zombie
+Green Zombie
+~ 280 Health Points, 33 Damage per Hit, 300 Experience
+In-Game Name: Irradiated Zombie
+These rare zombies appear at random, usually somewhere near the outpost, mostly seen in buildings. They shamble like their allies at first, then run faster at you, as they take damage. You can always search their bodies after they die and you will probably find blood samples, armour, weapons, or other low level items from them.
+
+Appears randomly in the Grey and Purple zones.
+
+
+
+Green Muscle Zombie
+Green Muscle Zombie
+~ 500 Health Points, 51 Damage per Hit, 900 Experience
+In-Game Name: Irradiated Charred Zombie
+Recently a much stronger version of the green zombie appeared near the center of Fairview; the Green Muscle Zombie. They look about the same as a Purple Zombie but pack a much heavier punch. They are rumored to be more common than the the fat green and the long armed green zombie, but carry less valuable items with them in comparison. Don't confuse them with normal green zombies, as they look similar, but they are darker and the power difference is enormous. An easy way to discern between Normal Greens and Muscles Greens is the crest running down the middle of their head (common to male purple zombies). If you see this, you're in for a fight.
+
+Appears randomly in the Red and Dark Red zones.
+
+
+
+Fat Green Zombie
+Fat Green Zombie
+~ 800 Health Points, 65 Damage per Hit, 1,125 Experience
+In-Game Name: Irradiated Mutant
+The fatter counterpart of a green zombie, they are much stronger, as well as slower. Fat Green sightings have been reported only a few streets away from the northeast and southeast extremes of the map. Like any other green (Boss) zombie, they raise the aggression and attention of nearby zombies by large amounts so killing and looting Fat Greens will be much more difficult due to their rare appearances having been only reported in the most dangerous of areas.
+
+Appears randomly in the early Long-Armed Zombie zone.
+
+
+
+Long-Armed Green Zombie
+Long-Armed Green Zombie
+~ 1,000 Health Points, 75 Damage per Hit, 2,250 Experience
+In-Game Name: Irradiated Advanced Mutant
+This is currently the toughest as well as the second rarest kind of zombie known by any survivors. Not only do they possess enormous strength, but long armed red zombies always surround them like minions. This is because the few reported appearances of this species of zombie happened at the northeastern end of the sector nicknamed Death Row or the southeastern at the end of the sector. Either pack some serious firepower with you, or don't even think about fighting. Even if you manage to kill it, you will still be surrounded by lots of long armed red zombies, which want to avenge their master by not letting you loot it so easily. If you wish to fight one, high agility and endurance are strongly recommended. If you happen to find this beast and lack agility, endurance, and courage you are recommended to get your arse back to the outpost as soon as possible because of massive amounts of aggro that always appear with this monster.
+
+Appears in the deepest parts of the Long-Armed Zombie zone. (= GLAZ - Green-Long Arm Zone)
+
+
+
+Tier V - The Behemoth
+
+Behemoth
+Behemoth
+~ 2,500 Health Points, ~ 82 Damage per Hit, 12,000 Experience
+In-Game Name: Behemoth
+Nicknamed "Big Red", the Behemoth is an extremely nasty mutant. Theories of its/their origin range from a rare individual having the right genetic blueprint to mutate into this lifeform, a new strain of N4, or a biological weapon let loose by insane, evil corporations. It is possible that this was the very first human to be infected, due to the fact its condition is much farther advanced than other zombies. Large spikes can be seen protruding from its back and arms, and its muscles and skeletal system are no longer human, increasing its height to an estimated 16 feet and giving it ungodly amounts of strength and speed. Rumors say that it walks through the city day and night, always following the loudest noises of dying brethren, but these are, like every rumor, unconfirmed, and used to scare children (and wanna-be explorers). So you may run into the Behemoth, just after slaughtering several groups of zombies nearby, but it may also find you randomly. Fleeing and surviving hunters tell that they run faster, once angered and heavily damaged. A few others even tell tales of having found precious items after slaying them in harrowing engagements, but no one ever found a dead Behemoth even near these battlefields, nor anywhere else. There are theories that this may mean that they possess great regenerative powers, and there may only be one singular Behemoth. It may be what caused the old helicopter to crash, as part of the last radio transmission was: "MOTHERF***ING, HUGE MOTHERF***ER!"
+
+Appears randomly anywhere around Fairview City. Max aggro can also make him appear.
+
+Old Zombies Edit Old Zombies sectionEdit
+These zombies appeared in the earlier stages of the infection, but vanished from the city after several weeks.
+
+Old Zombies
+Blue Zombies
+The blue zombies vanished shortly after being first discovered and were replaced by the commonly called "purple" zombies, which reside in the same area but are a bit stronger than the blue ones. Rumors say that the blue zombies possibly evolved, but too many people believe otherwise, as zombies do not breed, so most people say that their glowing flesh simply rotted.
+
+"Female Blue Zombie"	The Female Blue Zombie ~ 61 - 65 HP, 53 EXP [Pen Knife Units]
+The female zombie of the blue family, which are weaker than their male version, but still resemble a much greater threat, than any of the normal zombies.
+
+"Male Blue Zombie"	The Male Blue Zombie~ 71 - 75 HP, 53 EXP [Pen Knife Units]
+The male counterpart of the blue zombie family, which carries more than triple the strength of a regular male zombie within itself, and can be found quite a bit away from the safety of civilization.
+
+
+Red Zombies
+These started appearing around 30 screens away from the outpost, currently there are only reports of several kinds of male and fat zombies. They are the "prototype" reds in the game's early stages.
+
+"Red Zombie"	The Red Zombie ~ 91 - 95 HP, 68 EXP [Pen Knife Units]
+These red zombies are covered with the blood of their prey. Either way, if you meet one of them, you are already deep in their territory and these guys don't like visitors. Except for lunch of course. Before even considering to fight them, make sure you are well equipped and have enough lead to survive a wild rampage.
+
+"Fat Red Zombie"	The Fat Red Zombie ~ 116 - 120 HP, 75 XP [Pen Knife Units]
+If you thought it couldn't get worse, then guess what, it always can when zombies are involved. Against these guys, there is not much you can do but swing or shoot your remaining weapons like mad. In case you get unlucky enough to meet these in pairs or groups, these guys come with major health risks.
+
+"Shiny Red Zombie"	Shiny Red Zombie ~ 150 HP, 90 EXP [Pen Knife Units]
+A true beast of a zombie, which seems to be always covered in fresh blood. It's an inhabitant of the "Death Row", and a dangerous one for sure. The only thing left to do when you meet these monsters, is to run like you were being chased by Satan himself. But actually, the only thing you can do in Death Row is running, because no one truly survives Death Row.
+
+"No Image Available"	The Shiny Fat Red Zombie ~ 200 HP, ??? EXP [Pen Knife Units]
+These monstrosities are, by anyone's account, truly terrifying to behold. The Shiny Fat Red Zombie is a very rare zo

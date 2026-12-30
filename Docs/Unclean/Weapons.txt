@@ -1,0 +1,1374 @@
+------- Blades
+Weapon Picture	Description
+Pen Knife	The pen knife is a small blade designed for basic everyday use. Needless to say, this weapon is not ideal for poking holes in zombies. It is recommended to scrap this as soon as any replacement melee weapon is found. Damage: 1(all weapons' damage are based on the pen knife) Price $50-$70
+
+Chef Knife	A kitchen tool which was used for preparing foods and chopping vegetables, but it can also be used for chopping limbs in a pinch. The Chef class starts with a Chef Knife. Price $55-$60
+
+Hunting Knife	Once used for preparing wild game for dinner after a successful hunt, the hunting knife is now being employed to protect the wielder from becoming dinner.Price $65-$70
+
+Combat Knife	A powerful, military standard blade usually used as a last resort in the army, combat knives are still useful in a pinch. Price $170-$200
+
+Bowie Knife	A large fighting knife designed by 19th century American frontiersman, Jim Bowie. Its rugged and simple design inspired many other combat knives designers. Price $270-$300
+
+Razor	Replaced by newer, safer razors, the classic straight razor was usually used to cut facial hair without drawing a drop of blood. Now people use it to draw as much blood as possible from the zombies. Price $550-$700
+Added October 11, 2008
+
+Scalpel	A very sharp knife, typically used in hospitals for precise incisions into soft flesh to save human lives. Now these knifes continue to save human lives by killing the zombiefied population. Price $850-$900
+Added October 11, 2008
+
+Kris	An unusual type of dagger from Indonesia and the Phillipines, the kris serves as both a weapon and spiritual object. Some survivors love the style of this weapons, others simply its origin and rarity, but all of them agree that a kris is a useful zombie killer. Price $1400-$1700
+Added October 11, 2008
+
+Dusk Kris	A flame-shaped blade of Indonesian origin, forged by AdminPwn himself only for the most dedicated survivors.
+This weapon cannot be found in the city but bought in the Elite Shop for 50k (50,000 $).
+Added May 15, 2008
+
+Trench Knife	Designed for smashing through helmets and stabbing opponents in the tight conditions of trench warfare, the trench knife was a devastating last ditch weapon in the carnage of WWI.
+Price $3000-$4000 Likely a tribute to The Zombie Survival Guide.
+
+Machete	A long, cheap and deadly blade of Latin American design which is very effective for clearing vegetation and zombies alike. Probably the most classical zombie decapitator, this weapon is a popular choice within experienced zombie hunters. Price $5300-$6000
+
+Kukri	A sharp blade used by Nepalese and Indian warriors for centuries, both as a tool and weapon of war. Being a cross of a knife and an axe, the kukri is a powerful and extremely durable blade. Once feared by British raiding parties, it is an excellent tool for slicing up whatever comes your way in the city. Price $4000-$4700
+Added October 11, 2008
+
+Sabre	Based on the European and American cavalry sabers used until the late 19th century as a slashing weapon for horseback riders. Being a former sign of high ranking soldiers, the sabre is a devastating weapon, despite its light weight. Price $55000-$59000
+
+Katana	A legendary blade of Japanese design renowned for its deadly precision as well as the incredible amount of skill needed to forge a flawless katana. A well-forged katana is able to slice even human bones within seconds, making it a powerful weapon against all creatures alive or undead. Price $220000-$250000
+
+Dusk Razor	A powerful rapier-like blade. This rare and powerful monster of a blade is only forged by AdminPwn himself on demand, and even then only if they count, to the most dedicated survivors.
+This weapon cannot be found in the city but bought in the Elite Shop for 150k (150,000 $).
+Added May 15, 2008
+
+------- Blunts
+Weapon Picture	Description
+Fire Poker	Used to adjust logs in a fireplace, the fire poker is a weapon for the desperate indeed.
+
+Baseball Bat	A light bat used in the sport of baseball, and an effective club in a pinch.
+
+Golf Club	Usually used to throw golf balls into sand or water a few hundred meters away, the golf club is a good weapon for an aspiring zombie golfer.
+
+Cricket Bat	A deceptively powerful and light melee weapon.
+Likely a tribute to Shaun of the Dead.
+
+Fire Axe	Used by fire departments to smash through wreckage to rescue trapped fire victims, the fire axe is built for reliability and damage. The Fireman class starts with a Fire Axe.
+
+Iron Pipe	A surprisingly powerful and useful pipe made of strong, durable iron.
+
+Nail Bat	Just a bat with some nails in it, getting these nails stuck into zombies will become your favorite past time.
+
+Crowbar	Designed to wedge open doors and crates, and to lift objects, the crowbar has quickly found a role in fighting the undead.
+
+Shovel	Once used to bury the dead, the shovel is now used as a weapon to banish them from this Earth.
+Added Oct 11, 2008
+
+Wood Axe	A large, heavy axe formerly used to chop wood and now used to chop necks.
+Modified Oct 11, 2008: now requires 70 melee skill
+
+Sledge Hammer	A very heavy and powerful hammer that spreads force over a large area to inflict maximum damage. It also leaves your foes' skulls a nice red slush.
+Added Oct 11, 2008
+
+Battle Axe	An elaborate European style fighting axe meant originally for smashing through shields and light armor, the battle axe is now the preferred weapon of Viking zombie hunters.
+Modified Oct 11, 2008: now requires 100 skill.
+
+------- Chainsaws
+Weapon Picture	Description
+Dolmar PS
+"Dolmar PS"
+Very Fast Attack Speed
+Average Accuracy
+High Critical Chance
+30 Strength Required
+50 Melee Skill Required
+1 Damage per Hit
+
+Scrap Value: 1,300 $
+Rugged and solid, a great all-round saw for ripping logs, limb cutting and brush clearing, and now it can be used to saw the infected as well, with minimal hassle. The Dolmar company is known as one of the oldest chainsaw companies, established in 1927. It originated from Germany.
+Poulan Pro
+"Poulan Pro"
+Very Fast Attack Speed
+Average Accuracy
+High Critical Chance
+35 Strength Required
+60 Melee Skill Required
+1,25 Damage per Hit
+
+Scrap Value: 1,850 $
+A powerful electric chainsaw, designed to be used in the middle of winter, cutting down major “obstructions” with its powerful 4 HP blades. The Poulan company was established in 1946 and merged with the company "Weed Eater" in 1970. A few years later, it was purchased by Electrolux. Obstructions include the shambling undead as well.
+STIHL MS880
+"STIHL MS880"
+Very Fast Attack Speed
+Average Accuracy
+High Critical Chance
+40 Strength Required
+80 Melee Skill Required
+1,75 Damage per Hit
+
+Scrap Value: 3,250 $
+The STIHL MS880 Magnum chainsaw is heavy duty, designed to saw straight through an oak log like butter. The Stihl company was established in 1926 by Andreas Stihl in Stuttgart, Germany. It’s a professional’s tool, used by fire departments, farmers, and construction crews the world over, and is renowned for its power and durability. Apply directly to the zombies' foreheads to make them go away forever.
+Grinder
+"Grinder"
+Very Fast Attack Speed
+Average Accuracy
+High Critical Chance
+50 Strength Required
+100 Melee Skill Required
+2,75 Damage per Hit
+
+Scrap Value: 5,050 $
+No one knows where this beast came from. Close inspection by experienced outpost Engineers show it has an experimental high power engine (that may run on the souls of slain enemies), diamond edged teeth and the word "ASH" emblazoned on the side in flaming crimson letters. It’s a very powerful weapon, and only someone with extensive experience in combat and superhuman strength could possibly use it and not end up impaling himself or herself.
+Tribute to "Army of Darkness"
+
+------- Pistols
+Ammunition used: 9mm, .32, .357, .38, .40, .45, and .50 cartridges.
+The current Weapon Damage Values are not counted as "Pen Knife Units", they represent the exact ingame damages of the listed weapons. These values are no guesses, do not edit them.
+
+Weapon Picture	Description
+Beretta Tomcat
+"Beretta Tomcat"
+.32 Handgun Ammo
+7 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+5 Pistol Skill Required
+2 Damage per Hit
+
+Scrap Value: 75 $
+A small pocket pistol popular for concealed carrying. Was a mainstay of Fairview's Police, and a great deterrent against would-be robbers, but lacks the stopping power for killing zombies en-masse, and as such, a desperation weapon.
+The Police Officer class starts with an untradeable Beretta Tomcat, their trusted service pistol.
+
+Walther PPK
+"Walther PPK"
+.32 Handgun Ammo
+9 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+5 Pistol Skill Required
+2 Damage per Hit
+
+Scrap Value: 75 $
+Another pop-culture gun, the PPK was used to commit suicide by Nazi dictator Adolf Hitler and is James Bond's signature weapon.
+Added October 11, 2008
+
+Browning HP
+"Browning HP"
+.32 Handgun Ammo
+13 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+5 Pistol Skill Required
+2 Damage per Hit
+
+Scrap Value: 75 $
+A weapon designed by John Browning for the French military. Because he had already sold the Colt .45 designs to Colt, he had to work around the patents and design a new pistol.
+FN Five-seveN
+"FN Five-seveN"
+.32 Handgun Ammo
+20 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+10 Pistol Skill Required
+2 Damage per Hit
+
+Scrap Value: 150 $
+A pistol with a twenty-round magazine. So called because of the round it is chambered for. Fabrique Nationale has claimed, pre-outbreak, that this would pierce armor vests of any variety. Of course, Fabrique Nationale no longer produces their special armor-piercing ammunition, and as such, the black markets must use a weaker round.
+Colt Python
+"Colt Python"
+.357 Handgun Ammo
+6 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+Average Accuracy
+Very High Critical Chance
+20 Pistol Skill Required
+4 Damage per Hit
+
+Scrap Value: 450 $
+The Colt Python is a double action, large-frame handgun chambered for the powerful .357 Magnum cartridge. Pythons have a reputation for superior fit & finish, accuracy, smooth trigger pull and a tight cylinder lock-up.
+Glock 19
+"Glock 19"
+9 mm Handgun Ammo
+15 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+20 Pistol Skill Required
+3 Damage per Hit
+
+Scrap Value: 450 $
+Effectively, a reduced-size Glock 17, called the “Compact” by the manufacturer. It was first produced in 1988, primarily for the military and law enforcement.
+Beretta 8000
+"Beretta 8000"
+.357 Handgun Ammo
+10 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+25 Pistol Skill Required
+4 Damage per Hit
+
+Scrap Value: 675 $
+A more compact alternative to the full-sized Beretta 92 service pistol, in order to offer a compromise between concealment, ease of handling, accuracy and firepower.
+CZ 75
+"CZ 75"
+9 mm Handgun Ammo
+18 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+30 Pistol Skill Required
+3 Damage per Hit
+
+Scrap Value: 950 $
+A reliable and successful Czech handgun, the CZ-75 is produced in a variety of calibers and versions. It is, however, slightly too heavy for modern standards due to its full metal body.
+Luger
+"Luger"
+9 mm Handgun Ammo
+35 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+35 Pistol Skill Required
+3 Damage per Hit
+
+Scrap Value: 1,275 $
+A standard issue German pistol used in both World Wars, the Luger was the first ever weapon to use the 9mm Parabellum round, today the most common pistol cartridge. Strangely, they have shown up commonly with survivors, despite being a collector's item.
+Added October 11, 2008
+
+Webley 1942
+"Webley 1942"
+.38 Handgun Ammo
+7 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+Average Accuracy
+Very High Critical Chance
+40 Pistol Skill Required
+5 Damage per Hit
+
+Scrap Value: 1,650 $
+A British pistol made by Webley and Scott during the Second World War. Due to a shortage of official Enfield revolvers, the Webley was used officially, then unofficially, to supplement the Enfield as the official service pistol. Yet another puzzling antique that somehow is found in mass quantities.
+Glock 17
+"Glock 17"
+9 mm Handgun Ammo
+31 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+40 Pistol Skill Required
+3 Damage per Hit
+
+Scrap Value: 1,650 $
+A 9 mm pistol that is the favorite of law enforcement agencies around the world. Small, compact, light, and easy to fire. The Glock 17 was named so due to this model of Glock being the company's 17th patent.
+Glock 25
+"Glock 25"
+.38 Handgun Ammo
+15 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+40 Pistol Skill Required
+5 Damage per Hit
+
+Scrap Value: 1,650 $
+One of the many derivative of the Glock 19, adapted to use the .38 cartridge. Due to the relatively weak cartridge, the pistol features an unlocked breech and operates via straight blow-back of the slide. This method of operation required modification of the locking surfaces on the barrel as well as a redesign of the former locking block.
+CZ 99
+"CZ 99"
+.40 Handgun Ammo
+10 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+45 Pistol Skill Required
+6 Damage per Hit
+
+Scrap Value: 2,075 $
+A pistol made by Zastava Arms, Co. from Kragujevac, Serbia. Another offshoot of the CZ-75, it is more compact and modelled off the popular P226.
+SIG Sauer
+"SIG Sauer"
+.40 Handgun Ammo
+12 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+50 Pistol Skill Required
+6 Damage per Hit
+
+Scrap Value: 2,550 $
+The SIG Sauer company has long been renowned for producing accurate and powerful pistols - their P-series is no exception. Strangely, this pistol is an odd combination of all of the P-Series with no determinate markings. A prototype, perhaps?
+Added October 11, 2008
+
+HK USP
+"HK USP"
+.40 Handgun Ammo
+13 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+55 Pistol Skill Required
+6 Damage per Hit
+
+Scrap Value: 3,075 $
+A pistol designed by HK which incorporates many of the features found in the Colt. Produced in a variety of calibers including 9mm, .40, and .45. A reliable platform, it was a favorite of special operations teams and police around the globe, and as such, is a common, if not expensive, pistol in the black markets of the post-outbreak world.
+Colt Anaconda
+"Colt Anaconda"
+.45 Handgun Ammo
+8 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+Average Accuracy
+Very High Critical Chance
+60 Pistol Skill Required
+7 Damage per Hit
+
+Scrap Value: 3,650 $
+Billed as among the most accurate .44 Magnum Revolvers on the regular market, Colt's Anaconda is a popular large caliber revolver. Similar in design to the .357 Colt Python and based on the .357 Colt Trooper, but chambered for a more powerful round, the Anaconda was designed to compete against the Smith and Wesson Model 29 revolver. Perfect for reliving your favorite Dirty Harry moments, except with the undead.
+CZ 97B
+"CZ 97B"
+.45 Handgun Ammo
+10 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+70 Pistol Skill Required
+7 Damage per Hit
+
+Scrap Value: 4,950 $
+The CZ-97B is a semi-automatic handgun introduced in 1997 in caliber .45 ACP. Features include a screw in barrel bushing, loaded chamber indicator, and retains all the functionality, ergonomics and accuracy of its smaller sibling. The CZ 97B carries a full 10 rounds in the double column magazine.
+Desert Eagle
+"Desert Eagle"
+.50 Handgun Ammo
+12 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+High Critical Chance
+90 Pistol Skill Required
+8 Damage per Hit
+
+Scrap Value: 8,150 $
+A massive pistol designed by Magnum Research Inc., and largely manufactured by both IMI and Saco Defence, as well as Magnum Research. Tested by the Israeli Military before being scrapped due to extreme recoil, low magazine capacity, a tendency to jam, and a 3.5 kilogram weight. Afterwards, it became a popular handgun in the United States. This pistol has become somewhat of a legend through its excessive use in Hollywood action flicks and various video games.
+SW 500
+"SW 500"
+.50 Handgun Ammo
+10 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+Average Accuracy
+Very High Critical Chance
+95 Pistol Skill Required
+8,5 Damage per Hit
+
+Scrap Value: 9,075 $
+A five-shot, double-action revolver produced by Smith and Wesson, firing the .500 S&W cartridge. The advanced design of the firearm helps in counteracting recoil felt by the shooter. This includes the sheer weight of the firearm, use of rubber grips, the forward balance, and the use of a compensator. On certain S&W Performance Center models, the compensator is replaced with a full muzzle brake. It is marketed as the most powerful handgun in the world. Considered by some zombie hunters to be overkill, but there is no such thing as overkill.
+Modified October 11, 2008 - Now requires 95 instead of 100 Pistol Skill
+
+Raging Bull
+"Raging Bull"
+.50 Handgun Ammo
+4 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+Average Accuracy
+Very High Critical Chance
+100 Pistol Skill Required
+14 Damage per Hit
+
+Scrap Value: 10,050 $
+A massive handgun chambered in the .454 Taurus round, the Bull has been used to kill animals like buffalo, bear and elephant. Despite the S&W 500 firing a larger cartridge, this appears to be improved upon by various weaponsmiths in the city, starting with a compensator and improved cartridge. It also carries a distinctive red rubber strip along its grip.
+Added October 11, 2008
+
+Dusk Enforcer
+"Dusk Enforcer"
+.50 Handgun Ammo
+20 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+Very High Critical Chance
+100 Pistol Skill Required
+Unlimited Ammo
+Non-Transferable
+8 Damage per Hit
+
+Scrap Value: 10,050 $
+A mysterious revolver created by AdminPwn himself with a bizarre cylinder and chamber of some sort. This was created for only the most worthy survivors in Fairview.
+The appearance of this menacing weapon is similar to that of the Darkwatch Redeemer, as seen in Capcom / Ubisoft's 2005 game, Darkwatch.
+This weapon cannot be found in the city but bought in the Elite Shop for 300k (300,000 $).
+Added May 15, 2008
+
+------- Rifles
+Beretta RX4
+"Beretta RX4"
+5.5 mm Rifle Ammo
+10 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+High Accuracy
+High Critical Chance
+10 Rifle Skill Required
+
+6 Damage per Hit
+
+Scrap Value: 150 $
+A semi-automatic weapon designed by Beretta Holding of Italy to be a hunting rifle or a personal home defense weapon. The rifle was recently developed in 2005. The rifle comes in .223 and 5.56 NATO round versions. It also has a variety of stocks available for customization.
+Ruger Mini-14
+"Ruger Mini-14"
+5.5 mm Rifle Ammo
+15 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+High Accuracy
+High Critical Chance
+15 Rifle Skill Required
+
+6 Damage per Hit
+
+Scrap Value: 275 $
+A well-known and accurate rifle promoted as a miniature version of the infamous US M14 battle rifle, hence Mini-14. The rifle has been known to suffer from a lack of accuracy, compared to other rifles.
+
+The Farmer class starts with an untradeable Ruger Mini-14, their valuable defensive weapon.
+
+HK SL8
+"HK SL8"
+5.5 mm Rifle Ammo
+30 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+High Accuracy
+High Critical Chance
+20 Rifle Skill Required
+
+7 Damage per Hit
+
+Scrap Value: 450 $
+A sporting rifle manufactured by HK as the civilian edition of the famous G36. The rifle was first developed in 1998 and is currently still being produced. The rifle normally chambers the .223 caliber, otherwise known as the "varmint round", as well as 5.56 mm NATO standard ammunition.
+M24
+"M24"
+7.5 mm Rifle Ammo
+5 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+High Accuracy
+High Critical Chance
+30 Rifle Skill Required
+
+8 Damage per Hit
+
+Scrap Value: 950 $
+A military version of the Remington 700 rifle, used by snipers in the armed forces of the United States. Includes detachable telescopic sight, and can be rechambered to fire the more powerful .300 Winchester Magnum cartridge.
+M1 Garand
+"M1 Garand"
+7.5 mm Rifle Ammo
+8 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+Very High Accuracy
+High Critical Chance
+40 Rifle Skill Required
+
+9 Damage per Hit
+
+Scrap Value: 1,650 $
+Standard issue US Military rifle from 1936-1955, the Garand was a revolutionary design in terms of its semi-automatic action. The rifle is fed by unique 8-round clips which are ejected when the last round is fired, making the characteristic *ping* sound. It has a reputation for excellent reliability, accuracy, and firepower.
+Arctic Warfare
+"Arctic Warfare"
+7.5 mm Rifle Ammo
+10 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+Very High Accuracy
+High Critical Chance
+50 Rifle Skill Required
+
+9 Damage per Hit
+
+Scrap Value: 2,550 $
+This rifle was designed by the arms manufacturer in Britain called Accuracy International. Their rifles have proved popular due to their extreme accuracy and reliablity as civilian, police and military rifles. The rifle was first produced in 1983 up to current times. This rifle has come in all different variations of calibers from the .338 to the 7mm. Its manufacturers claimed that this rifle is even able to operate normally in arctic climate conditions, thus the name.
+
+Added October 11, 2008
+
+Enfield
+"Enfield"
+7.5 mm Rifle Ammo
+10 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+Very High Accuracy
+High Critical Chance
+50 Rifle Skill Required
+
+9 Damage per Hit
+
+Scrap Value: 2,550 $
+An accurate British bolt-action rifle. It is unknown as to what model is represented of it in the game, but by the appearance of it, it appears to be an "American Enfield." The "American Enfield" refers to the Enfield Model 1917. Traditionally, this rifle would be of a .30 caliber round.
+
+Added October 11, 2008
+
+M21
+"M21"
+7.5 mm Rifle Ammo
+10 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+Very High Accuracy
+High Critical Chance
+50 Rifle Skill Required
+
+9 Damage per Hit
+
+Scrap Value: 2,550 $
+Originally named the XM21, it was an accurized M14 semi-automatic rifle equipped with several improvements. It was officially renamed M21 in 1975 and has served as the US sniper rifle of choice for 19 years.
+
+Added October 11, 2008
+
+HK MSG-9
+"HK MSG-9"
+7.5 mm Rifle Ammo
+20 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+Very High Accuracy
+High Critical Chance
+60 Rifle Skill Required
+
+9 Damage per Hit
+
+Scrap Value: 3,650 $
+Chambered in the 7.62 x 51mm NATO round, the German made H&K "Military Marksman Rifle" 90 was designed to be a cheaper alternative to the PSG-1. As with the PSG-1, this rifle was restricted to law enforcement and military. The most notable difference between the MSG90 and the PSG-1 is the updated scope mount allowing for an interchangeable scope.
+SIG 550
+"SIG 550"
+5.5 mm Rifle Ammo
+20 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+High Accuracy
+High Critical Chance
+75 Rifle Skill Required
+
+7 Damage per Hit
+
+Scrap Value: 5,675 $
+As a sniper version of the Swiss Army standard-issued assault rifle, the new SIG 550 is closely tied to the first-ever assault rifle, the Sturmgewehr 44.
+
+Added October 11, 2008
+
+Falcon OP96
+"Falcon OP96"
+12.7 mm Rifle Ammo
+7 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+Very High Accuracy
+High Critical Chance
+80 Rifle Skill Required
+
+11 Damage per Hit
+
+Scrap Value: 6,450 $
+A huge sniper rifle manufactured by the Czech Republic. Little is known about the rifle, except that it fires 12.7 mm rounds and has a bull-pup design.
+Dragunov
+"Dragunov"
+7.5 mm Rifle Ammo
+15 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+High Accuracy
+High Critical Chance
+90 Rifle Skill Required
+
+8 Damage per Hit
+
+Scrap Value: 8,150 $
+The SVD (Snayperskaya Vintovka Dragunova) was designed to extend the effective range and provide sniper support for Soviet infantry squads. Accurate and quite reliable, it was adopted and copied in many (especially former Eastern-bloc) countries.
+
+Modified October 11, 2008 - Now requires 90 instead of 40 Rifle Skill
+
+M82A2
+"M82A2"
+12.7 mm Rifle Ammo
+15 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+Very High Accuracy
+High Critical Chance
+90 Rifle Skill Required
+
+11 Damage per Hit
+
+Scrap Value: 8,150 $
+The Barrett M82 was designed as an "anti-materiel rifle", meaning that it was not intended for direct use against live targets, but to damage and destroy equipment like jeeps and lighter APCs by using the devastating .50 BMG round. The A2 variety uses the bull-pup design that places the ammo feed behind the trigger mechanism, which makes it possible to shorten the rifle while retaining barrel length.
+
+Modified October 11, 2008 - Now requires 90 instead of 100 Rifle Skill
+
+VSS Vintorez
+"VSS Vintorez"
+9 mm Rifle Ammo
+20 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+High Accuracy
+High Critical Chance
+100 Rifle Skill Required
+
+9 Damage per Hit
+
+Scrap Value: 10,050 $
+A Russian sniper rifle made specifically for the Spetsnaz, one of the best special forces units in the world. The rifle is made for stealth attacks and can be stripped down and fitted inside a customized briefcase. Notable differences of the VSS to more common rifles are that the actual barrel is only about 1/3 of the length of the visible "barrel", the rest is a high quality silencer specifically made to shoot the rare and subsonic 9 x 39 mm cartridge.
+
+Added October 11, 2008
+
+------- Shotguns
+Benelli M1
+"Benelli M1"
+20 Gauge Ammo
+3 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+Average Accuracy
+Zero Critical Chance
+10 Shotgun Skill Required
+
+2 x 8 Damage per Hit
+
+Scrap Value: 150 $
+The Benelli M1 is a semi-automatic shotgun manufactured by Benelli Armi S.P.A. It is available in several versions for civilian, law enforcement and military use. It features the proprietary Benelli recoil system, known for its reliability and easy maintenance. There seems to be an odd influx of 20-gauge firing, three-shell capacity versions of these normally powerful shotguns in the streets of Fairview.
+Stoeger Uplander
+"Stoeger Uplander"
+16 Gauge Ammo
+2 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+Average Accuracy
+Zero Critical Chance
+20 Shotgun Skill Required
+
+3 x 8 Damage per Hit
+
+Scrap Value: 450 $
+The Stoeger Uplander is a double barreled shotgun manufactured by Stoeger Industries. It is based on a traditional English shotgun design and is a civilian shotgun primarily used for hunting wildfowl and for skeet shooting. Tally-ho!
+Remington 870
+"Remington 870"
+16 Gauge Ammo
+4 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+Average Accuracy
+Zero Critical Chance
+30 Strength Required
+30 Shotgun Skill Required
+
+3 x 8 Damage per Hit
+
+Scrap Value: 950 $
+The Remington Model 870 is a U.S. made pump-action shotgun manufactured by Remington Arms Company, Inc. It is widely used by the public for target shooting, hunting, and self-defense. It is also commonly used by U.S. law enforcement agencies as well as military groups such as Special Operations Command units of the U.S. Marine Corps, the U.S. Army and the U.S. Navy. Unsurprisingly, Fairview PD had a fair amount of these shotguns in their arsenal.
+Winchester 1300
+"Winchester 1300"
+12 Gauge Ammo
+4 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+Average Accuracy
+Zero Critical Chance
+30 Strength Required
+35 Shotgun Skill Required
+
+4 x 8 Damage per Hit
+
+Scrap Value: 1,275 $
+A now obsolete pump-action shotgun manufactured by the Winchester Repeating Arms Co. Doesn't stop wannabe cowboys from using it against the undead.
+
+Added October 11, 2008
+
+Remington 1100
+"Remington 1100"
+12 Gauge Ammo
+5 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+Average Accuracy
+Zero Critical Chance
+40 Strength Required
+40 Shotgun Skill Required
+
+4 x 8 Damage per Hit
+
+Scrap Value: 1,650 $
+The Remington 1100 is a gas-operated semi-automatic shotgun, popular among waterfowlers and clay target shooters.
+Saiga-20
+"Saiga-20"
+20 Gauge Ammo
+8 Round Capacity
+Slow Reload Speed
+Average Firing Speed
+Average Accuracy
+Zero Critical Chance
+30 Strength Required
+45 Shotgun Skill Required
+
+2 x 10 Damage per Hit
+
+Scrap Value: 2,075 $
+An AK-47 style combat shotgun using the widely available 20 gauge shells, a rarity at higher levels.
+
+Added October 11, 2008
+
+FORT 500
+"FORT 500"
+12 Gauge Ammo
+6 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+Average Accuracy
+Zero Critical Chance
+40 Strength Required
+45 Shotgun Skill Required
+
+4 x 8 Damage per Hit
+
+Scrap Value: 2,075 $
+The Fort-500 shotgun is a conventional pump-action shotgun developed by Scientific and Production Organization Fort. It has a steel receiver and plastic or wooden furniture with all versions having barrels with removable choke tubes. The same choke interface on police guns allows for installation of cup-type launchers intended to fire tear-gas grenades.
+
+Added October 11, 2008
+
+SPAS 12
+"SPAS 12"
+12 Gauge Ammo
+9 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+Average Accuracy
+Zero Critical Chance
+40 Strength Required
+50 Shotgun Skill Required
+
+4 x 8 Damage per Hit
+
+Scrap Value: 2,550 $
+The SPAS-12 was designed in the late 1970s by the Italian company Luigi Franchi Spa as a special purpose, military and police close combat weapon. It can be switched between gas operated self-loading mode and manually operated pump mode.
+
+Added October 11, 2008
+
+Mossberg 500
+"Mossberg 500"
+12 Gauge Ammo
+12 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+Average Accuracy
+Zero Critical Chance
+50 Strength Required
+60 Shotgun Skill Required
+
+4 x 9 Damage per Hit
+
+Scrap Value: 3,650 $
+The Mossberg 500 is a shotgun manufactured by O.F. Mossberg & Sons. Rather than a single model, the 500 is really a series of widely varying hammerless, pump action repeaters, all of which share the same basic receiver and action, but differ in bore size, barrel length, choke options, as well as stock and forearm materials. Intended for use in harsh and dirty conditions, the Model 500 series is designed to be easy to clean and maintain. Perfect for the rugged zombie hunter.
+Protecta
+"Protecta"
+12 Gauge Ammo
+12 Round Capacity
+Slow Reload Speed
+Average Firing Speed
+Average Accuracy
+Zero Critical Chance
+80 Strength Required
+80 Shotgun Skill Required
+
+4 x 9 Damage per Hit
+
+Scrap Value: 6,450 $
+The Protecta, also known as the Armsel Striker, is a revolver-type shotgun first made in Rhodesia designed specifically for riot control and military combat. Probably found from various criminal organizations in Fairview, as it is an uncommon gun.
+USAS-12
+"USAS-12"
+12 Gauge Ammo
+20 Round Capacity
+Slow Reload Speed
+Fast Firing Speed
+Average Accuracy
+Zero Critical Chance
+100 Strength Required
+100 Shotgun Skill Required
+
+4 x 8 Damage per Hit
+
+Scrap Value: 10,050 $
+Originally made and designed by Daewoo Precision Industries, the USAS-12 is a fully automatic combat shotgun made to provide sustained fire in close-combat situations. Used more commonly by people looking to kill other humans... not zombies
+
+------- Machine Guns
+Sub-Machine Guns
+Weapon Picture	Description
+Skorpion
+"Skorpion"
+.32 Handgun Ammo
+20 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Low Accuracy
+Zero Critical Chance
+15 Machine Gun Skill Required
+
+2 Damage per Hit
+Scrap Value: 275 $
+A sub-machine gun manufactured and exported by Czechoslovakia during the Cold War, using a range of small caliber pistol rounds. Its small size, however, made it popular as a concealed-carry weapon for the KGB, special forces, and law enforcement.
+
+The Soldier class starts with an untradeable Skorpion, their last defense gun.
+
+UZI
+"UZI"
+9 mm Handgun Ammo
+20 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Low Accuracy
+Low Critical Chance
+15 Machine Gun Skill Required
+
+2 Damage per Hit
+Scrap Value: 275 $
+A SMG used by the Israeli Defense Forces and the American FBI as a close quarters weapon. It is accurate and reliable for a submachine gun, with the magazine well grip allowing a user to reload in darkness, and a pop-culture symbol.
+FN P90
+"FN P90"
+.32 Handgun Ammo
+50 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Low Accuracy
+Low Critical Chance
+20 Machine Gun Skill Required
+
+2 Damage per Hit
+Scrap Value: 450 $
+A revolutionary weapons system straight from Fabrique Nationale (Belgium), the P90 is an SMG partner to the FN Five-SeveN pistol. Originally, both guns use the new 5.7 x 28 mm piercing pistol round which greatly enhanced their magazine capacity, but due to the rarity of this special ammunition, it was tweaked to use .32 rounds instead. Was made for vehicle crews who do not use assault rifles, but it was quickly adopted by various law enforcement agencies around the world.
+MP5
+"MP5"
+9 mm Handgun Ammo
+30 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Low Accuracy
+Low Critical Chance
+25 Machine Gun Skill Required
+
+2 Damage per Hit
+Scrap Value: 675 $
+The German made Heckler & Koch "Maschinenpistole 5" has become somewhat of a legend. Chambered mostly in 9 mm Parabellum, it has been used extensively by the British SAS, US Navy, Marine Corps, and various law enforcement agencies due to its great accuracy and extreme reliability. The MP5 was already a pretty common and popular gun before the outbreak, and now just these advantages made this weapon a highly valued survival tool, if not lacking in firepower.
+PP90
+"PP90"
+9 mm Handgun Ammo
+50 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Low Accuracy
+Low Critical Chance
+35 Machine Gun Skill Required
+
+3 Damage per Hit
+Scrap Value: 1,275 $
+A relatively obscure weapon, the PP90 was a failed experiment in the production of folding, super-compact firearms, designed by the KBP Instrument Design Bureau in the 1990s. Using the small 9 mm round and a very simplistic design, it may have failed as a weapon to the KBP, but it is a very useful weapon for survivors, as they usually have to drag a lot of looted items with them and need light and effective guns.
+Ingram M11
+"Ingram M11"
+.38 Handgun Ammo
+16 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Low Accuracy
+Low Critical Chance
+40 Machine Gun Skill Required
+
+5 Damage per Hit
+Scrap Value: 1,650 $
+The Ingram MAC 11 is a smaller variant of its bigger brother, the MAC 10. It is often fitted with a silencer that forms an additional front grip. Compact and simple, it provides devastating firepower at around 1200 rounds per minute.
+HK UMP
+"HK UMP"
+.40 Handgun Ammo
+30 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Low Accuracy
+Low Critical Chance
+30 Strength Required
+50 Machine Gun Skill Required
+
+5 Damage per Hit
+Scrap Value: 2,550 $
+The German made H&K "Universale Maschinenpistole", was H&K's attempt to produce a sophisticated, yet affordable weapon system. Chambered in 9 mm Parabellum, .40, and .45, the UMP shares most of its inner workings with its big brother, the G36.
+Thompson
+"Thompson"
+.45 Handgun Ammo
+50 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Low Accuracy
+Low Critical Chance
+30 Strength Required
+70 Machine Gun Skill Required
+
+6 Damage per Hit
+Scrap Value: 4,950 $
+One of the world's most famous sub-machine guns, the Thompson or Tommy gun has been used by WWII soldiers and prohibition-era gangsters. It was manufactured pre-outbreak by a mail-order company, but locked in a semi-auto firing due to regulations. However, crafty engineers have rigged these to fire full-auto.
+
+Added October 11, 2008
+
+K-50M
+"K-50M"
+.50 Handgun Ammo
+35 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Low Accuracy
+Low Critical Chance
+30 Strength Required
+90 Machine Gun Skill Required
+
+6,5 Damage per Hit
+Scrap Value: 8,150 $
+The K-50M was developed by the North Vietnamese military during the Vietnam War (Produced from 1958 to 1965). The K-50M had a cyclic rate of 700 rounds per minute with a muzzle velocity of 488 m/sec, firing 7.62 x 25 mm "Tokarev" rounds. The K-50M had a retractable stock and a 269 mm long barrel. For ammunition compatibility and firepower reasons, many of these sub-machine guns were modified to fire .50 AE instead of the rather rare and weak, yet highly armor penetrating 7.62 handgun ammunition.
+
+Added October 11, 2008
+
+Assault Rifles & Machine Guns
+Weapon Picture	Description
+FN FNC
+"FN FNC"
+5.5 mm Rifle Ammo
+30 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Very Low Accuracy
+Very Low Critical Chance
+30 Strength Required
+40 Machine Gun Skill Required
+
+8 Damage per Hit
+
+Scrap Value: 1,650 $
+Developed by the Belgian arms manufacturer Fabrique Nationale and used by the Belgian military. Single, burst, and automatic fire.
+
+Added October 11, 2008
+
+M16
+"M16"
+5.5 mm Rifle Ammo
+30 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Very Low Accuracy
+Very Low Critical Chance
+30 Strength Required
+40 Machine Gun Skill Required
+
+8 Damage per Hit
+
+Scrap Value: 1,650 $
+Standard US Military issue for over 40 years, the M16 has a modular design capable of accepting grenade launchers, flashlights, and lasers. Renowned for its accuracy and innovative new design, but not for its reliability, a stigma it has not shaken off to this day, despite anecdotes for cleaning it. Unsurprisingly, local Army outposts yielded many of the common M16A2, M16A3, and M16A4 variants.
+Masada
+"Masada"
+5.5 mm Rifle Ammo
+30 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Very Low Accuracy
+Very Low Critical Chance
+30 Strength Required
+40 Machine Gun Skill Required
+
+8 Damage per Hit
+
+Scrap Value: 1,650 $
+Also known as the Bushmaster ACR, it was a project to create an independently-created self-loading rifle based off the Masada Adaptive Combat Weapon System. Bushmaster had taken over production and development of the weapon shortly before the outbreak.
+
+Added October 11, 2008
+
+SA80
+"SA80"
+5.5 mm Rifle Ammo
+30 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Very Low Accuracy
+Very Low Critical Chance
+30 Strength Required
+40 Machine Gun Skill Required
+
+8 Damage per Hit
+
+Scrap Value: 1,650 $
+A bullpup-style assault rifle developed in Britain, the SA80 is utilized by several world armies.
+
+Added October 11, 2008
+
+Steyr AUG
+"Steyr AUG"
+5.5 mm Rifle Ammo
+42 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Very Low Accuracy
+Very Low Critical Chance
+30 Strength Required
+45 Machine Gun Skill Required
+
+8 Damage per Hit
+
+Scrap Value: 2,075 $
+Austrian made assault rifle. One of the first bull-pup type rifles in the world, famous for its then-futuristic look.
+XM8
+"XM8"
+5.5 mm Rifle Ammo
+100 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Very Low Accuracy
+Very Low Critical Chance
+50 Strength Required
+70 Machine Gun Skill Required
+
+8 Damage per Hit
+
+Scrap Value: 4,950 $
+A well-funded military project prototype to create a lightweight, affordable assault rifle for modern warfare that had been canceled for mysterious reasons. Civilians have been raiding military armories for these prototype rifles.
+
+Added October 11, 2008
+
+FN FAL
+"FN FAL"
+7.5 mm Rifle Ammo
+25 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Very Low Accuracy
+Very Low Critical Chance
+50 Strength Required
+70 Machine Gun Skill Required
+
+9 Damage per Hit
+
+Scrap Value: 4,950 $
+A popular, powerful and accurate assault rifle adopted by many countries around the world. As it is popular with police, - surprise - Fairview's police had a fair amount of these weapons.
+AK 47
+"AK-47"
+7.5 mm Rifle Ammo
+35 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Very Low Accuracy
+Very Low Critical Chance
+60 Strength Required
+80 Machine Gun Skill Required
+
+9 Damage per Hit
+
+Scrap Value: 6,450 $
+The legendary Automatic Kalashnikov Model 47 was one of the first weapons of the Assault Rifle class. Due to its relative cheapness and incredible reliability, it is by far the most widely used assault rifle in the world. With its powerful 7.62x39 round, the AK-47 can penetrate medium bulletproof vests as well as hit targets beneath lighter cover. Though later versions use a fragmenting 5.45 round, this common variant doesn't.
+FN Minimi
+"FN Minimi"
+5.5 mm Rifle Ammo
+45 Round Capacity
+Slow Reload Speed
+Super Fast Firing Speed
+Very Low Accuracy
+Very Low Critical Chance
+80 Strength Required
+90 Machine Gun Skill Required
+
+8 Damage per Hit
+
+Scrap Value: 8,150 $
+Belgian made "squad automatic weapon" that fires the NATO standard 5.56 x 45mm round. Comes with a 200 round plastic box magazine or 100 round cloth magazine, and is capable of accepting standard NATO STANAG magazines. Was adopted by the US army as the M249 SAW, replacing the M60.
+FN MAG
+"FN MAG"
+7.5 mm Rifle Ammo
+80 Round Capacity
+Very Slow Reload Speed
+Super Fast Firing Speed
+Very Low Accuracy
+Very Low Critical Chance
+100 Strength Required
+100 Machine Gun Skill Required
+
+10 Damage per Hit
+
+Scrap Value: 10,050 $
+Belgian made "general purpose machine gun." chambered in the powerful 7.62x51mm NATO round. The FN MAG can be configured for fixed and vehicle mounts as well as infantry carried. This weapon is used extensively by British and American armies as well as other NATO and non-NATO allied countries.
+M60
+"M60"
+7.5 mm Rifle Ammo
+200 Round Capacity
+Very Slow Reload Speed
+Super Fast Firing Speed
+Very Low Accuracy
+Very Low Critical Chance
+100 Strength Required
+100 Machine Gun Skill Required
+
+10 Damage per Hit
+
+Scrap Value: 10,050 $
+A very prominent machine gun throughout the Vietnam War, it was produced in 1958 up to our current times. Throughout its times, it has come in many variants and in multiple calibers, and still in use with various militaries around the world.
+
+Added October 11, 2008
+
+GAU-19
+"GAU-19"
+12.7 mm Rifle Ammo
+300 Round Capacity
+Very Slow Reload Speed
+F***ing Fast! Firing Speed
+Ultra Low Accuracy
+Very Low Critical Chance
+100 Strength Required
+100 Machine Gun Skill Required
+
+13 x 3 Damage per Hit
+
+Scrap Value: 10,050 $
+The GAU-19 is an electrically driven Gatling Gun that fires deadly .50 BMG (12.7 x 99 mm) rounds at up to 2000 rounds per minute. Weighing in at a hefty 140 pounds and having a recoil force exceeding 500 pounds, the GAU-19 normally cannot be wielded by a man and is intended for use in helicopters, on ships and vehicles - however, engineers have, somehow, someway, modified the minigun for human use. These modifications reduced the firing speed to "only" about 600 rounds per minute, implemented a new cartridge feeding system and custom-tooled cartridges that reduced felt recoil by massive amounts, and various tweaks to the barrels and firing mechanism to reduce weight and enhance humane usability of the GAU-19. This beast of a gun costs thousands of dollars to fire... for only a few seconds.
+
+Added October 11, 2008
+
+------- Explosives
+M79
+"M79"
+Grenade Ammo
+1 Round Capacity
+Very Slow Reload Speed
+Very Slow Firing Speed
+Average Accuracy
+Zero Critical Chance
+20 Explosives Skill Required
+
+36 Area Damage per Hit
+
+Scrap Value: 450 $
+Developed and used widely during the Vietnam War, the M79 is still a reliable squad support weapon from the jungles of Asia to Middle Eastern deserts.
+HK69
+"HK69"
+Grenade Ammo
+1 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+Average Accuracy
+Zero Critical Chance
+40 Explosives Skill Required
+
+36 Area Damage per Hit
+
+Scrap Value: 1,650 $
+The HK69A1 is a 40 mm grenade launcher developed and produced by the West German Heckler & Koch company. The weapon is designed to engage enemy troops and strong points out to a distance of 350 m. It was widely used to stop the initial outbreak's "riots" by deploying illumination flares, smoke grenades, tear gas grenades and even HE grenades, but in the end nothing could stop the masses of infected.
+GM94
+"GM94"
+Grenade Ammo
+3 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+Average Accuracy
+Zero Critical Chance
+60 Explosives Skill Required
+
+36 Area Damage per Hit
+
+Scrap Value: 3,650 $
+The GM-94 grenade launcher is a relatively recent development of the famous Russian KBP design bureau, located in the city of Tula. It is intended mostly for various Spetsnaz elements of the Russian army, FSB (Federal Security Service) and MVD (Internal Affairs Ministry). It is a weapon for urban warfare - its main goal is to provide troops with short and very short range weapon firing high explosive and non-lethal (tear gas) shells.
+RG6
+"RG6"
+Grenade Ammo
+6 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+Average Accuracy
+Zero Critical Chance
+80 Explosives Skill Required
+
+36 Area Damage per Hit
+
+Scrap Value: 6,450 $
+A revolver type grenade launcher produced in eastern Europe and used by the Russian army and special forces. It fires 40 mm grenades and can hold 6 rounds in the cylindrical system that revolves with each shot.
+Hawk-MM1
+"Hawk-MM1"
+Grenade Ammo
+12 Round Capacity
+Slow Reload Speed
+Very Slow Firing Speed
+Average Accuracy
+Zero Critical Chance
+90 Explosives Skill Required
+
+36 Area Damage per Hit
+
+Scrap Value: 8,150 $
+An American made revolver type grenade launcher that was designed to provide plenty of firepower quickly in a close quarters fight. Uses 40 mm grenades and can hold 12 grenades in the cylinder.
+
+Modified October 11, 2008 - Now requires 90 instead of 100 Explosives Skill
+
+XM25
+"GM94"
+Grenade Ammo
+6 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+Average Accuracy
+Zero Critical Chance
+100 Explosives Skill Required
+
+36 Area Damage per Hit
+
+Scrap Value: 10,050 $
+The XM25, also known as the XM25 Individual Airburst Weapon Defense System, was developed by Heckler & Koch in partnership with Alliant Techsystems in 2005. It fires 25mm grenades that can be designated to burst in mid air, thus giving the weapon its full name.
+
+Added October 11, 2008
+
+------- Special Gear
+ Dusk Equipment
+This equipment is available to all players, that is, if you're good enough. The only place to buy this fine equipment is at the Elite Shop, which opens it's doors only to the weekly top rated Dead Frontier survivor or PVP. Will you be good enough? (Added at the 15th May, 2008)
+
+
+
+Equipment Picture	Description
+Dusk Kris
+"Dusk Kris"
+Slow Attack Speed
+Average Accuracy
+Very High Critical Chance
+50 Melee Skill Required
+Non-Transferable
+
+12 Damage per Hit
+Scrap Value: 1,300 $
+A flame-shaped blade of Indonesian origin, forged by AdminPwn himself only for the most dedicated survivors.
+Dusk Razor
+"Dusk Razor"
+Very Slow Attack Speed
+Average Accuracy
+Very High Critical Chance
+100 Melee Skill Required
+Non-Transferable
+
+19 Damage per Hit
+Scrap Value: 5,050 $
+The Dusk Razor is strange and powerful rapier-like blade which has yet to find a match, in terms of raw damage potential. This rare and powerful monster of a blade is only forged by AdminPwn himself on demand, and even then only if they count, to the most dedicated survivors.
+Dusk Enforcer
+"Dusk Enforcer"
+.50 Handgun Ammo
+20 Round Capacity
+Fast Reload Speed
+Average Firing Speed
+Average Accuracy
+Very High Critical Chance
+100 Pistol Skill Required
+Unlimited Ammo
+Non-Transferable
+
+8 Damage per Hit
+Scrap Value: 10,050 $
+A mysterious revolver created by AdminPwn himself with a bizarre cylinder and chamber of some sort. This was created for only the most worthy survivors in Fairview.
+The appearance of this menacing weapon is similar to that of the Darkwatch Redeemer, as seen in Capcom / Ubisoft's 2005 game, Darkwatch.
+"Dusk Mesh"
+Another of AdminPwn's specialties, this suit surpasses even the ZRX-H Reactive armor. How the man manages to craft such armor, it's not known.
+
+
+[edit] Unique Equipment
+There are two types of Unique Equipment, but they both share the same attribute: they were created by AdminPwn.
+
+[edit] Beta and pre-Beta Weapons
+Equipment Picture	Description
+"Dawn Razor"	A unique item, which was once purchasable from the in-game shop. This rare item is very weak in direct combat, but comes with maximum bonus stats, which means, that it's very valuable as a 3rd slot weapon. The Dawn Razor was made to commemorate the game's beta release.
+"Patriach Blade"	A unique item gained from the Admin personally, if you made a contribution to the game in the old forum, such as a weapon idea or a service as moderator.
+Amputator
+"Amputator"
+Very Slow Attack Speed
+Average Accuracy
+Very High Critical Chance
+No Melee Skill Required
+
+16 Damage per Hit Scrap Value: 5050 $
+A mysterious and bloody blade that looks like an old ragged machete, but is sharper and more powerful than even the katana. It is very easy to use and can be wielded by even the most inexperienced melee users.
+This weapon could only be bought from the Credit Shop for 1250 credits (1000 for Gold Members). It was on sale from July 21st till August 21st.
+
+
+[edit] Custom Equipment
+This equipment was specially made by AdminPwn on player request in the early Beta days in exchange for credits. This process was soon discontinued as it was time consuming and took away AdminPwn's time to work on the actual game. There is no mention of the feature to ever return, please do not ask.
+
+Equipment Picture	Description
+BM59
+"BM59"
+7.5 mm Rifle Ammo
+20 Round Capacity
+Fast Reload Speed
+Very Fast Firing Speed
+Very Low Accuracy
+Very Low Critical Chance
+No Skill Required
+
+The first custom weapon in the game, owned by LtFrankie.
+"Zetsuei Blades"	The only dual-wielding item in Dead Frontier formerly known as the Forsaken Blades, this unique weapon was requested by Forsaken Prodigy. They have no melee or strength requirements and "Average Attack Speed" instead of "Very Slow Attack Speed". This means that they have twice the attack speed of a normal katana.
+But the question is, what is the exact damage per hit on this weapon? Copies of these blades can now be purchased for 4000 credits.Check the stickies in the selling section of the Dead Frontier forums for more information.
+
+Rebellion
+"Rebellion"
+9 mm Rifle Ammo
+20 Round Capacity
+Slow Reload Speed
+Slow Firing Speed
+High Accuracy
+High Critical Chance
+40 Rifle Skill Required
+
+9.5 Damage per Hit
+Rebellion is a modified VSS Vintorez designed for higher accuracy at longer ranges. Rebellion's owner is Blaqk, but it's currently being used by various trusted members of the Black Dragon Clan.Copies of Rebellion can now be purchased for 4000 credits,with a discount for Gold Member status players.Check the stickies in the selling section of the Dead Frontier forum for more information.
+"Ban Hammer"	Wielding immense power, the Moderators of Dead Frontier have been granted a mighty ban hammer. Rumor has it should it strike you in Player versus Player combat, you are instantly banned and owned very hard. It is currently unknown if a critical from this weapon on a player bans for five times as long.
+My Reputation
+"My Reputation"
+90 Durability Points
+40% Damage Absorption
+35 Strength Required
+Repair by Engineer Level 25+
+
+Scrap Value: 1,150 $
+Originally Forsaken Prodigy's old armor, it was bought by Ximpulse, who is now the sole owner.
+"Black Dragon Scale"	A revolutionary armor, designed by VoraX. It is a specific redesign of the ZRX-H Reactive, currently the best armor in existence, and a symbol of his clan. Selected Black Dragon Agents own similar version of this armor.
+"Black Dragon Mesh"	An armor designed for Avenged and Reznorock. It is a perfect copy of the Black Dragon Scale. Designed by the best, it is a symbol of Black Dragon Supremacy.
+Gauss Rifle
+"Gauss Rifle"
+
+
+
+
+9 mm Rifle Ammo
+25 Round Capacity
+Slow Reload Speed
+Fast Firing Speed
+Very High Accuracy
+Very High Critical Chance
+60 Strength Required
+100 Rifle Skill Required
+Scrap Value: 10,050 $
+Sometime while looting, Reznorock found a load of shredded Iridium pieces, the hardest metal known to man, in an unknown spot in the deep city. At first he mistook them for high quality silver or steel, but while collecting them off the ground, he soon felt the metal's unusually high weight. Back at Nastya's Holdout, he brought them to AdminPwn to analyze the metal and maybe form something useful out of them.
+The costly result was a combination of a sniper rifle and a machine gun - a high powered weapon of supreme damage potential and accuracy with a heavy and very durable structure, that brings death upon whatever it gets aimed at.
+
+
+
+[edit] Customized Equipment
+Not to be mistaken for the unique pieces above, these items are simply regular equipment to which names have been changed in exchange for credits. These could also be "God Crafted", meaning that they were Master Crafted with the maximum Stats and Proficiency boosts possible. Below are just a few examples of possible customized equipment, please do not add more.
+
+Equipment Picture	Description
+"Wrath of Ximpulse"	The Wrath of Ximpulse.
+"Hands of Ximpulse"	The Hands of Ximpulse, originally owned by Ximpulse, now owned by lvirusl.
+"Ardent Dawn"	Renamed almost God crafted ZX11 Reactive. A symbol of the clan Ardent Angels. Originally the clan leader Euphoria's, now in the hands of Jin Doshinao.

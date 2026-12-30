@@ -1,0 +1,237 @@
+Sports Armour
+"Sports Armour"
+20 Durability
+20% Damage Absorption
+Repair by Engineer Level 3+
+
+Scrap Value: $ 506
+Made for minor protection from the hazards of sporting, such as stray baseballs. In a "normal" outbreak, these lightweight pieces of plastic would have sufficed - of course, this incarnation of the undead coming with stronger-than-normal zombies and mutants that could easily crush tanks and pierce metal, it's near useless against the N4 strains. Being lightweight and coming in all shapes and sizes, it does not weigh the user down, allowing even unfit people to wear it without it obstructing them.
+Zylon Vest
+"Zylon Vest"
+40 Durability
+25% Damage Absorption
+Repair by Engineer Level 15+
+
+Scrap Value: $ 1,850
+Zylon, a thermoset synthetic polymer, is used in products that require high strength and good thermal stability. However, Zylon Meshes were proven to be somewhat unreliable, due to its eventual degradation from age, thus providing less protection than was expected.
+Kevlar Vest
+"Kevlar Vest"
+60 Durability
+30% Damage Absorption
+Repair by Engineer Level 15+
+
+Scrap Value: $ 1,850
+Kevlar Vests are a lightweight and durable type of body armor, due to Kevlar fibers having a very high tensile strength. As such, they can provide good protection against projectiles such as bullets. Although they are very much bulletproof, the protection against the brute strength or claws of a zombie or even the melee weapons of fellow survivors is rather limited.
+Flak Jacket
+"Flak Jacket"
+80 Durability
+35% Damage Absorption
+35 Strength Required
+Repair by Engineer Level 25+
+
+Scrap Value: $ 3,850
+Flak Jackets were used as far back as World War II, to provide pilots with protection from Anti-Aircraft Flak. While it is rather weak on its own, manufacturers have used modern techniques to greatly augment the strength of these jackets, by adding mainly metal or ceramic plating into these vests. The plating makes the jackets substantially heavier, and users have to be physically fit to an extent, in order for it not to hinder movements. Strangely, there seems to have been a revival in these obsolete jackets.
+Mesh SLX
+"Mesh SLX"
+80 Durability
+40% Damage Absorption
+Repair by Engineer Level 35+
+
+Scrap Value: $ 6,650
+The Mesh SLX Vest provides more protection than any other previous ballistic vest could, and had twice the durability. It is also much lighter than a flak jacket, owing to the lightweight, synthetic fibers that easily absorbed and dispelled all kinetic impacts, and a new type of light ceramic plating in the armor that surpasses kevlar by far. Even better, it was repairable, unlike a few other ballistic vests - though it needs an experienced engineer to repair its complex web of fibers and plating.
+Mesh RX-2
+"Mesh RX-2"
+100 Durability
+45% Damage Absorption
+Repair by Engineer Level 35+
+
+Scrap Value: $ 6,650
+An improvement to the Mesh SLX, the Mesh RX-2 affords its wearer more protection with a re-design of the weave and a new chemical composition of the plates, while still remaining lightweight so that anyone could wear it. Because of the high quality materials used in its construction, only engineers with a lot of knowledge about materials could repair it.
+SN-42
+"SN-42"
+100 Durability
+50% Damage Absorption
+40 Strength Required
+Repair by Engineer Level 25+
+
+Scrap Value: $ 3,850
+The SN-42 was created in 1942 by the Red Army. Consisting of two pressed steel plates weighing in at 7.7 pounds each, it provides decent protection from the slashing claws of zombies, while also providing protection from the force of the impact. Unsurprisingly, junkyard engineers and WWII fanatics have whipped up some for the good people of Fairview, stopping both stray bullets and zombies by way of layers and layers of scrap metal and alloys, however its weight limits its usage to stronger survivors only. Due to the unusual shape and color, it was quickly nicknamed the "Potato Sack".
+Exterminator Mesh
+"Exterminator Mesh"
+120 Durability
+50% Damage Absorption
+Repair by Engineer Level 45+
+
+Scrap Value: $ 10,250
+Its sleek design coupled with light weight makes this piece of mesh armor very attractive for survivors. Exterminator Meshes are heavily upgraded versions of the Mesh SLX radically re-designed, allowing even the weakest survivor to be able to wear it. Using synthetic fibers and highly refined polymers during the production, the engineers who created this armor have been using expensive high quality material, which results in one of the best mesh armors available.
+Exterminator Mesh GT
+"Exterminator Mesh GT"
+140 Durability
+55% Damage Absorption
+Repair by Engineer Level 45+
+
+Scrap Value: $ 10,250
+The same engineers who built the Exterminator Mesh overworked it again and managed to build a slightly more pricey, yet even superior mesh by using only newest materials and thus patching up the few existing weaknesses of the Exterminator Mesh with ease. Concepted to be more effective yet similary weight efficient compared to the Exterminator Mesh, the GT version replaces several core metal parts and fiber meshes with better compressed, thus harder and lighter materials, creating a worthy improvement over the older version.
+Reactive SLX
+"Reactive SLX"
+120 Durability
+55% Damage Absorption
+55 Strength Required
+Repair by Engineer Level 35+
+
+Scrap Value: $ 6,650
+The Reactive SLX is the product from years of intensive research and development - a strange chemical gel that laughed off armor piercing rounds and made a .500 S&W round feel like a poke. It was reinforced with superhard alloys and complex, kinetic impact reducing weaves of fiber, which were very expensive yet highly effective. As such, it was produced in small amounts for special forces units and the occasional presidential security detail.
+Reactive XT800
+"Reactive XT800"
+150 Durability
+60% Damage Absorption
+70 Strength Required
+Repair by Engineer Level 35+
+
+Scrap Value: $ 6,650
+Created by the same people who pioneered the Reactive SLX and the Exterminator GT, the Reactive XT800 armor, in its time, was rumored to be the most durable armor ever known to man. A widely-circulated pre-outbreak video shows it taking five seconds of GAU-8 fire, still looking brand new after the test. Of course, very little is known about this armor - the usual government classifying and the company refusing to reveal how the vest even worked. Its price alone proved for it to be unpopular, coupled with a lack of explanation of how it worked. Even if you are lucky enough to find one, keep in mind such a complex piece of armor can only be repaired by the most experienced and knowledgeable engineers.
+Exterminator Reactive
+"Exterminator Reactive"
+180 Durability
+70% Damage Absorption
+90 Strength Required
+Repair by Engineer Level 45+
+
+Scrap Value: $ 10,250
+The outpost's engineers have outdone themselves once again with another redesign of the Exterminator Mesh, by using very recently recovered blueprints for future armor designs from a nearby research facility. Reinforcing almost every part of the armor you can think of with the newest experimental alloys, it now covers almost the whole body with pure metal, providing excellent protection. Its effectiveness comes with two very high prices: One being the problem that its sheer weight requires almost super-human strength to wear it for extensive amounts of time, along with the extreme rarity of the necessary materials and the huge amount of time and pain-staking effort required to create this armor.
+Exterminator Reactive XT
+"Exterminator Reactive XT"
+220 Durability
+85% Damage Absorption
+100 Strength Required
+Repair by Engineer Level 45+
+
+Scrap Value: $ 10,250
+Thinking about taking another try at tuning existing Exterminator Reactive armors, the top engineering squad of Nastya's decided to abolish all thoughts of cash or comfort limits within armors and instead go to the limits of human wearbility and material stability, by modifying the Exterminator Reactives to the most extreme (XT) limits. No expense was spared - everything is covered and reinforced with heavy ceramic plates, barely managing to stay flexible by use of a chemical gel, the same used in some other armors to reduce kinetic impact forces. This armor has succeeded at being the heaviest and most expensive type of mobile protection for a single human being, which in exchange will save you from more harm than you can even think of.
+Dusk Mesh
+"Dusk Mesh"
+150 Durability
+60% Damage Absorption
+Repair by Engineer Level 45+
+Non-Transferable
+
+Scrap Value: $ 10,250
+The Dusk Mesh is a rarely seen armor, made almost purely out of synthetic black fibers of an unknown yet lightweight material, which provides a lot of security while obstructing its user not much more than air itself. Being unavailable on the normal market, forbidden to trade or sell and even more of a status symbol than a highely valued piece of armor, the Dusk Mesh is sold only by AdminPwn himself to those who prove themselves worthy of being called true elite survivors.
+
+This armor cannot be found in the city but is available in the Elite Shop for 700k. (700,000 $)
+
+Dusk Reactive
+"Dusk Reactive"
+240 Durability
+90% Damage Absorption
+100 Strength Required
+Repair by Engineer Level 45+
+Non-Transferable
+
+Scrap Value: $ 10,250
+A suit of armor even rarer than the Dusk Mesh was never expected to exist, but apparently a new type of armor called "Dusk Reactive" recently appeared as the main defense of some of the most experienced survivors known in Fairview, carrying the trademark black of armors crafted by AdminPwn's master engineers. Nothing is confirmed, but the few survivors who have heard of this armor babble on about powered suits, nanotechnology and secret government alloys, which AdminPwn's engineers snicker about. It is suspected that this armor is only available at the Elite Shop, akin to the Dusk Mesh.
+
+This armor cannot be found in the city but is available in the Elite Shop for 1m. ($ 1,000,000)
+
+
+
+Old Armors
+These types of armor were used from the beginning of the beta stage till 18 September, 2009 when they were renamed and re-skinned.
+
+
+
+Armored Jackets, Meshes & Reactives
+Flak Jacket
+"Flak Jacket"
+20 Durability
+20% Damage Absorption
+Repair by Engineer Level 3+
+
+Scrap Value: $ 506
+Originally, jackets of this type were issued to pilots due to Anti-Aircraft flak. The most basic, and cheapest, of armor found in the rotting streets, probably from surplus stores.
+
+Modified September 18, 2009 - Replaced by the Sports Armour
+
+SA1 Mesh
+"SA1 Mesh"
+40 Durability
+25% Damage Absorption
+Repair by Engineer Level 15+
+
+Scrap Value: $ 1,850
+The SA1 Mesh was a recent addition to the civilian market of armor. It was beginning to show up in light police duty and to the civilian market before the apocalypse. It was praised for comfort and light weight, but not its minimal protective qualities.
+
+Modified September 18, 2009 - Replaced by the Zylon Vest
+
+XR22 Mesh
+"XR22 Mesh"
+60 Durability
+30% Damage Absorption
+Repair by Engineer Level 20+
+
+Scrap Value: $ 2,750
+The XR22 model abandoned the imposed limitations on civilian armor and moved closer to military wear. The armor strength comes from its enhanced Kevlar web that covers a large portion of the body, and its high craftsmanship. It was popular among SWAT and FBI teams, among other government agencies as it could be easily concealed under clothing.
+
+Modified September 18, 2009 - Replaced by the Kevlar Vest
+
+XZ8-GX Mesh
+"XZ8-GX Mesh"
+80 Durability
+35% Damage Absorption
+35 Strength Required
+Repair by Engineer Level 25+
+
+Scrap Value: $ 3,850
+The XZ8 is the strongest mesh armor known to man - or so its manufacturer claimed. All pretense of comfort or cost were disregarded in its manufacture, so as to make an armor that could allows it user to survive a gun battle in the world of increasingly high caliber weapons. Both a new super-fiber woven into the mesh, several ceramic armor plates, and its helmet and shoulder guards, enable it take enormous punishment.
+
+Modified September 18, 2009 - Replaced by the Flak Jacket
+
+LR8 Reactive
+"LR8 Reactive"
+100 Durability
+50% Damage Absorption
+40 Strength Required
+Repair by Engineer Level 30+
+
+Scrap Value: $ 5,150
+The LR8 armor was widely used in many countries' armed forces before the outbreak. It was then considered the pinnacle of personal defensive technology - popular with many mercenary and terrorist groups as well. Its manufacturing secrets were closely guarded, and the knowledge of its repair and upkeep is limited to skilled engineers.
+
+Modified September 18, 2009 - Replaced by the SN-42
+
+ZX11 Reactive
+"ZX11 Reactive"
+120 Durability
+55% Damage Absorption
+55 Strength Required
+Repair by Engineer Level 45+
+
+Scrap Value: $ 8,350
+It was eventual that even the venerable LR8 would eventually have a successor, and the ZX11 was it. It was years from mass production - the extremely fine fibers, superhard alloys, and weave used in its construction were very expensive. Even then, it was produced in small amounts for special forces units and the occasional presidential security detail.
+
+Modified September 18, 2009 - Replaced by the Reactive SLX
+
+ZRX-H Reactive
+"ZRX-H Reactive"
+150 Durability
+60% Damage Absorption
+70 Strength Required
+Repair by Engineer Level 45+
+
+Scrap Value: $ 10,250
+Created by the same people who pioneered the LR8 and ZX11 Reactive armors, the ZRX-H Reactive armor is rumored to be the most durable armor ever known to man. This armor was said to be able to withstand a bullet from a 12.7mm high-powered sniper rifle without a scratch. Of course, very little is known about this armor - the usual government classifying and the company refusing to reveal how the vest even worked. Its price alone proved for it to be unpopular, coupled with a lack of explanation. Even if you are lucky enough to find one, keep in mind such a complex piece of armor can only be repaired by the most experienced and knowledgeable engineers.
+
+Modified September 18, 2009 - Replaced by the Reactive XT800
+
+Dusk Mesh
+"Dusk Mesh"
+120 Durability
+60% Damage Absorption
+Repair by Engineer Level 25+
+Non-Transferable
+
+Scrap Value: $ 1,150
+And not to be outdone, the Dusk Mesh displaces the ZRX-H Reactive. Some claim it to be a powered combat suit. It's created by AdminPwn for those who prove themselves to be elite survivors or those directly under his plan.
+
+This armor cannot be found in the city but was previously available in the Elite Shop for 300k. ($ 300,000)
+
+Added May 15, 2008; Re-Skinned September 18, 2009
